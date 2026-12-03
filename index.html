@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Junaid Bhuiyan — Network & IT Executive specializing in Network Security, Surveillance Systems and Python Automation." />
+  <meta name="author" content="Junaid Bhuiyan" />
+  <meta name="theme-color" content="#070b12" />
+  <title>Junaid Bhuiyan — Network &amp; IT Executive</title>
+
+  <!-- Open Graph / social preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Junaid Bhuiyan — Network &amp; IT Executive" />
+  <meta property="og:description" content="Network Security, IP Surveillance &amp; Python Automation. Explore Junaid's interactive portfolio." />
+  <meta property="og:image" content="assets/junaid-profile.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Junaid Bhuiyan — Network &amp; IT Executive" />
+  <meta name="twitter:image" content="assets/junaid-profile.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/favicon.png" />
+</head>
+<body>
+  <!-- scroll progress -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Junaid Bhuiyan home">
+        <span class="brand-mark">JB</span>
+        <span class="brand-text">Junaid<span class="accent">.</span>dev</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#credentials" class="nav-link">Credentials</a>
+        <a href="#capabilities" class="nav-link">Visuals</a>
+        <a href="#operations" class="nav-link">Operations</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">
+          <svg class="ic-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="ic-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <a class="btn btn-sm btn-primary nav-cv" href="assets/Junaid_Bhuiyan_CV.pdf" download>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>
+          CV
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <canvas class="hero-canvas" id="netCanvas" aria-hidden="true"></canvas>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-content reveal">
+          <span class="eyebrow"><span class="pulse-dot"></span> Available for opportunities</span>
+          <h1 class="hero-title">Hi, I'm <span class="grad-text">Junaid Bhuiyan</span></h1>
+          <h2 class="hero-role">I'm a <span class="typed" id="typed"></span><span class="caret" aria-hidden="true"></span></h2>
+          <p class="hero-lead">
+            Network &amp; IT Executive with <strong>2+ years</strong> of hands-on experience
+            in enterprise networking, network security, and IP surveillance systems.
+            I design resilient networks, secure them, and <strong>automate</strong> the boring parts with Python.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              View My Work
+            </a>
+            <a href="assets/Junaid_Bhuiyan_CV.pdf" download class="btn btn-ghost">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>
+              Download CV
+            </a>
+            <a href="#contact" class="btn btn-text">Let's talk →</a>
+          </div>
+          <ul class="hero-tech" aria-label="Main skills">
+            <li>MikroTik</li>
+            <li>Cisco</li>
+            <li>CCTV / NVR</li>
+            <li>VPN</li>
+            <li>Windows Server</li>
+            <li>Python</li>
+          </ul>
+          <div class="socials" aria-label="Social links">
+            <a href="https://linkedin.com/in/junaid-bhuiyan-network-engineer" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+            </a>
+            <a href="https://github.com/Junaidbhuiyan591" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.3-1.7-1.3-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.73 1.27 3.4.97.1-.75.41-1.27.74-1.56-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.43-2.7 5.4-5.28 5.69.42.36.79 1.08.79 2.18v3.23c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg>
+            </a>
+            <a href="mailto:junaidhossain591@gmail.com" aria-label="Email" title="Email">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            </a>
+            <a href="tel:+8801720470056" aria-label="Phone" title="Phone">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- profile / status card -->
+        <aside class="hero-card glass reveal" aria-label="Profile card">
+          <div class="pf-top">
+            <div class="avatar-ring">
+              <div class="avatar">
+                <img src="assets/junaid-profile.jpg" alt="Portrait of Junaid Bhuiyan" width="700" height="700" loading="eager" />
+              </div>
+              <span class="avatar-badge" title="Verified profile">
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+            </div>
+            <span class="status-pill"><span class="pulse-dot"></span> Online</span>
+          </div>
+          <h3 class="pf-name">Junaid Bhuiyan</h3>
+          <p class="pf-role">Network &amp; IT Executive</p>
+          <p class="pf-loc">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Gazipur, Dhaka, Bangladesh
+          </p>
+          <div class="pf-stats">
+            <div class="pf-stat"><b data-count="2" data-suffix="+">0</b><span>Years Exp.</span></div>
+            <div class="pf-stat"><b data-count="8" data-suffix="+">0</b><span>Projects</span></div>
+            <div class="pf-stat"><b data-count="45" data-suffix="+">0</b><span>Devices</span></div>
+          </div>
+          <div class="pf-terminal" aria-hidden="true">
+            <div class="term-bar"><span></span><span></span><span></span><em>junaid@network:~</em></div>
+            <div class="term-body">
+              <p><span class="t-green">$</span> whoami</p>
+              <p class="t-dim">network_security_engineer</p>
+              <p><span class="t-green">$</span> status --check</p>
+              <p class="t-dim"><span class="t-ok">✓</span> firewall: active</p>
+              <p class="t-dim"><span class="t-ok">✓</span> vpn tunnels: established</p>
+              <p class="t-dim"><span class="t-ok">✓</span> automation: running</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll to about">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">01 — About</span>
+          <h2 class="section-title">Building secure, connected &amp; automated infrastructure</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I'm a <strong>Network &amp; IT Executive</strong> based in Gazipur, Bangladesh, with over
+              two years of hands-on experience managing enterprise networks, IT infrastructure, and
+              multi-branch surveillance systems.
+            </p>
+            <p>
+              My day-to-day spans <strong>MikroTik &amp; Cisco routing</strong>, VLAN segmentation, VPN and
+              GRE tunnels, firewall hardening, and 24/7 IP camera / NVR operations. I also build
+              <strong>Python automations</strong> for config backups, scheduled restarts, network health
+              checks and automated alerting — so infrastructure runs itself.
+            </p>
+            <p>
+              My current role also covers <strong>Windows server backup &amp; ERP support</strong>,
+              attendance/biometric systems, IT stock &amp; asset management, and remote or onsite
+              branch support — with automated checks and reports wherever possible.
+            </p>
+            <p>
+              Currently pursuing <strong>Cisco CCNA</strong> and continuously expanding into cloud and
+              advanced network engineering.
+            </p>
+            <div class="about-info">
+              <div class="info-item"><span>Email</span><a href="mailto:junaidhossain591@gmail.com">junaidhossain591@gmail.com</a></div>
+              <div class="info-item"><span>Phone</span><a href="tel:+8801720470056">+880 1720-470056</a></div>
+              <div class="info-item"><span>Location</span><p>Tumilia, Kaligonj, Gazipur, Dhaka</p></div>
+              <div class="info-item"><span>Languages</span><p>Bengali (Native) · English (Intermediate)</p></div>
+            </div>
+          </div>
+
+          <div class="about-side reveal">
+            <div class="stat-cards">
+              <div class="stat-card glass">
+                <div class="stat-ico">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+                </div>
+                <b data-count="2" data-suffix="+">0</b>
+                <span>Years Experience</span>
+              </div>
+              <div class="stat-card glass">
+                <div class="stat-ico">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                </div>
+                <b data-count="8" data-suffix="+">0</b>
+                <span>Client Projects</span>
+              </div>
+              <div class="stat-card glass">
+                <div class="stat-ico">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                </div>
+                <b data-count="45" data-suffix="+">0</b>
+                <span>Devices Managed</span>
+              </div>
+              <div class="stat-card glass">
+                <div class="stat-ico">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg>
+                </div>
+                <b data-count="3">0</b>
+                <span>Certifications</span>
+              </div>
+            </div>
+            <div class="about-quote glass">
+              <p>“Secure the network, automate the routine, monitor everything.”</p>
+              <span>— my operating principle</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="section alt" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">02 — Skills</span>
+          <h2 class="section-title">Technical arsenal</h2>
+          <p class="section-sub">From routing tables to camera feeds and Python scripts.</p>
+        </div>
+
+        <div class="skills-layout">
+          <div class="skill-cards">
+            <!-- card 1 -->
+            <article class="skill-card glass reveal">
+              <div class="skill-ico">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>
+              </div>
+              <h3>Networking Fundamentals</h3>
+              <ul>
+                <li>IP Addressing &amp; Subnetting — VLSM, CIDR</li>
+                <li>DHCP pools, leases &amp; static bindings</li>
+                <li>DNS forwarding &amp; name resolution</li>
+                <li>Link-status, bandwidth &amp; performance monitoring</li>
+                <li>LAN/WAN design, monitoring &amp; troubleshooting</li>
+                <li>PRTG &amp; MikroTik Dude monitoring</li>
+              </ul>
+            </article>
+            <!-- card 2 -->
+            <article class="skill-card glass reveal">
+              <div class="skill-ico">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 14V6a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8"/><path d="M6 18h.01M10 18h.01"/></svg>
+              </div>
+              <h3>Routing — MikroTik &amp; Cisco</h3>
+              <ul>
+                <li>MikroTik RouterOS — routing, NAT, firewall, scripting</li>
+                <li>GRE tunnels &amp; site-to-site VPN</li>
+                <li>Bandwidth management, load balancing &amp; QoS/Queue</li>
+                <li>Cisco CCNA — interfaces, ACLs, static/dynamic routing</li>
+                <li>Routing protocols — Static, OSPF, BGP</li>
+              </ul>
+            </article>
+            <!-- card 3 -->
+            <article class="skill-card glass reveal">
+              <div class="skill-ico">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="6" rx="2"/><rect x="2" y="15" width="20" height="6" rx="2"/><path d="M6 6h.01M6 18h.01"/></svg>
+              </div>
+              <h3>Switching &amp; VLAN Security</h3>
+              <ul>
+                <li>Managed switch administration</li>
+                <li>VLAN, trunking, STP/RSTP</li>
+                <li>Port configuration &amp; link troubleshooting</li>
+                <li>Port security &amp; MAC limiting/binding</li>
+                <li>Unused port lockdown</li>
+                <li>VLAN hopping prevention &amp; infrastructure improvement</li>
+              </ul>
+            </article>
+            <!-- card 4 -->
+            <article class="skill-card glass reveal">
+              <div class="skill-ico">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              </div>
+              <h3>Network Security</h3>
+              <ul>
+                <li>Router &amp; firewall ACLs, NAT/port filtering</li>
+                <li>IPsec / GRE encrypted tunnels</li>
+                <li>ARP spoofing, VLAN hopping &amp; BGP hijack mitigation</li>
+                <li>Nmap scanning &amp; Wireshark analysis</li>
+                <li>Introduction to Cybersecurity</li>
+              </ul>
+            </article>
+            <!-- card 5 -->
+            <article class="skill-card glass reveal">
+              <div class="skill-ico">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 6h.01M6 18h.01"/></svg>
+              </div>
+              <h3>Systems &amp; Infrastructure</h3>
+              <ul>
+                <li>Windows &amp; Windows Server administration</li>
+                <li>Server monitoring, configuration &amp; maintenance</li>
+                <li>RDP, NAS/storage &amp; scheduled backup management</li>
+                <li>Linux commands, logs &amp; services</li>
+                <li>Network printers, POS &amp; peripherals</li>
+                <li>Hardware/software troubleshooting</li>
+              </ul>
+            </article>
+            <!-- card 6 -->
+            <article class="skill-card glass reveal">
+              <div class="skill-ico">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+              </div>
+              <h3>ERP &amp; Telephony</h3>
+              <ul>
+                <li>ERP data entry &amp; operational reporting</li>
+                <li>Asterisk / FreePBX installation</li>
+                <li>Extensions &amp; call routing</li>
+                <li>Voicemail setup &amp; troubleshooting</li>
+              </ul>
+            </article>
+            <!-- card 7 -->
+            <article class="skill-card glass reveal">
+              <div class="skill-ico">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg>
+              </div>
+              <h3>Automation, AI &amp; Web</h3>
+              <ul>
+                <li>Python automation — backups, restarts, health scripts</li>
+                <li>Automated monitoring, alerting &amp; reporting pipelines</li>
+                <li>Open Router Agent &amp; AI tooling (ChatGPT, Claude, Gemini)</li>
+                <li>HTML, CSS, JavaScript</li>
+                <li>MS Office, Microsoft 365 &amp; Google Workspace</li>
+              </ul>
+            </article>
+            <!-- card 8 -->
+            <article class="skill-card glass reveal">
+              <div class="skill-ico">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+              </div>
+              <h3>Surveillance &amp; AI Cameras</h3>
+              <ul>
+                <li>IP camera / NVR / DVR setup &amp; remote access</li>
+                <li>PoE switches &amp; injectors</li>
+                <li>SmartPSS, DSS, iVMS-4200, HikCentral, Milestone</li>
+                <li>AI analytics — motion, people counting, facial recognition</li>
+                <li>CCTV monitoring, footage search/download &amp; offline recovery</li>
+                <li>Access control, biometric &amp; card readers</li>
+              </ul>
+            </article>
+
+            <!-- card 9 -->
+            <article class="skill-card glass reveal">
+              <div class="skill-ico">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><path d="m4.9 4.9 4.2 4.2M14.9 14.9l4.2 4.2M14.9 9.1l4.2-4.2M9.1 14.9l-4.2 4.2"/></svg>
+              </div>
+              <h3>IT Operations &amp; Support</h3>
+              <ul>
+                <li>Remote branch support — diagnose &amp; solve</li>
+                <li>Onsite hardware, network, CCTV &amp; server support</li>
+                <li>Server, NVR, MikroTik &amp; switch fleet management</li>
+                <li>IT device lifecycle, password &amp; access security</li>
+                <li>Branch IT — network, server, CCTV &amp; software systems</li>
+                <li>Technical problem solving &amp; continuous improvement</li>
+              </ul>
+            </article>
+
+            <!-- card 10 -->
+            <article class="skill-card glass reveal">
+              <div class="skill-ico">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M8 11h8M8 15h6"/></svg>
+              </div>
+              <h3>ITSM, Reporting &amp; Inventory</h3>
+              <ul>
+                <li>Attendance device configuration &amp; troubleshooting</li>
+                <li>Employee workflow monitoring &amp; monthly reports</li>
+                <li>Stock monitoring, issue/receive tracking &amp; records</li>
+                <li>Stock management system development &amp; improvement</li>
+                <li>ERP monitoring, maintenance &amp; user support</li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- proficiency -->
+          <div class="proficiency glass reveal">
+            <h3>Core Proficiency</h3>
+            <p class="mini-sub">Hands-on, production-tested.</p>
+            <div class="bar-item"><div class="bar-top"><span>MikroTik RouterOS</span><em>90%</em></div><div class="bar"><i data-bar="90"></i></div></div>
+            <div class="bar-item"><div class="bar-top"><span>IP Surveillance / NVR</span><em>90%</em></div><div class="bar"><i data-bar="90"></i></div></div>
+            <div class="bar-item"><div class="bar-top"><span>VLAN &amp; Switching</span><em>88%</em></div><div class="bar"><i data-bar="88"></i></div></div>
+            <div class="bar-item"><div class="bar-top"><span>VPN &amp; Firewall</span><em>85%</em></div><div class="bar"><i data-bar="85"></i></div></div>
+            <div class="bar-item"><div class="bar-top"><span>Cisco Routing &amp; Switching</span><em>80%</em></div><div class="bar"><i data-bar="80"></i></div></div>
+            <div class="bar-item"><div class="bar-top"><span>Network Security</span><em>82%</em></div><div class="bar"><i data-bar="82"></i></div></div>
+            <div class="bar-item"><div class="bar-top"><span>Windows Server</span><em>80%</em></div><div class="bar"><i data-bar="80"></i></div></div>
+            <div class="bar-item"><div class="bar-top"><span>Python Automation</span><em>75%</em></div><div class="bar"><i data-bar="75"></i></div></div>
+
+            <div class="tag-cloud">
+              <span>MikroTik</span><span>Cisco</span><span>VLAN</span><span>VPN</span><span>GRE</span>
+              <span>OSPF</span><span>BGP</span><span>Firewall</span><span>Nmap</span><span>Wireshark</span>
+              <span>PRTG</span><span>Python</span><span>Asterisk</span><span>NVR</span><span>PoE</span><span>Linux</span>
+              <span>CCTV</span><span>ERP</span><span>Biometric</span><span>Inventory</span><span>Access Control</span><span>Server</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">03 — Experience</span>
+          <h2 class="section-title">Where I've made an impact</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="tl-item reveal">
+            <div class="tl-dot"></div>
+            <div class="tl-card glass">
+              <div class="tl-head">
+                <div>
+                  <h3>Network &amp; IT Executive</h3>
+                  <p class="tl-company">Fu Info Tech Ltd. · Dhaka, Khilket, Nikunjo-1</p>
+                </div>
+                <span class="tl-date">May 2024 — Present</span>
+              </div>
+              <ul class="tl-list">
+                <li>Segmented office networks with <strong>VLANs</strong> to isolate and initialize multiple IP cameras, keeping live surveillance feeds stable and latency-free.</li>
+                <li>Configured and maintained <strong>IP cameras, NVR/DVR</strong> and access control systems with AI-based monitoring for smooth 24/7 performance.</li>
+                <li>Implemented <strong>load balancing</strong> across MikroTik and Cisco routers/switches, reducing latency and improving overall performance.</li>
+                <li>Managed multiple client sites and projects in parallel — troubleshooting, configuration and support.</li>
+                <li>Optimized network configurations to cut downtime while multitasking across concurrent projects.</li>
+                <li>Set up and maintained <strong>Windows Server, RDP, NAS/storage</strong>, IP and POS printers for daily operations.</li>
+                <li>Mitigated network-layer threats — <strong>ARP spoofing, VLAN hopping, BGP route hijacking</strong> and fiber-tap attempts using Nmap and Wireshark.</li>
+                <li>Performed ERP data entry and reporting, ensuring accurate, timely operational records.</li>
+                <li>Installed and maintained <strong>Asterisk/FreePBX</strong> telephony — extensions, call routing and voicemail.</li>
+                <li>Own daily IT operations across <strong>CCTV/NVR, MikroTik/managed switches, Windows servers, ERP and attendance/biometric</strong> systems.</li>
+                <li>Automate recurring backup, health and alert checks; maintain IT stock/asset records and provide remote + onsite branch support.</li>
+              </ul>
+              <div class="tl-tags">
+                <span>MikroTik</span><span>Cisco</span><span>VLAN</span><span>VPN</span><span>NVR/DVR</span><span>Windows Server</span><span>Python</span><span>ERP</span><span>Attendance</span><span>Inventory</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="tl-item reveal">
+            <div class="tl-dot muted"></div>
+            <div class="tl-card glass">
+              <div class="tl-head">
+                <div>
+                  <h3>Freelance &amp; Lab Projects</h3>
+                  <p class="tl-company">Self-directed · Home Lab &amp; Client Sites</p>
+                </div>
+                <span class="tl-date">2023 — Present</span>
+              </div>
+              <p class="tl-para">Continuously building and breaking things in a home lab: MikroTik labs, GRE/VPN tunnels, VLAN labs, and Python automation for network monitoring and reporting.</p>
+              <div class="tl-tags">
+                <span>Home Lab</span><span>Automation</span><span>CCNA Lab</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="section alt" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">04 — Projects</span>
+          <h2 class="section-title">Selected work</h2>
+          <p class="section-sub">Real deployments and automation that keep networks alive.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card glass reveal">
+            <div class="pc-top">
+              <span class="pc-badge">Network</span>
+              <span class="pc-arrow">↗</span>
+            </div>
+            <h3>Multi-Branch VLAN Segmentation</h3>
+            <p>Designed isolated VLANs for offices and camera networks, preventing broadcast storms and enabling simultaneous multi-camera initialization without stream drops.</p>
+            <div class="pc-tags"><span>MikroTik</span><span>VLAN</span><span>Switching</span></div>
+          </article>
+
+          <article class="project-card glass reveal">
+            <div class="pc-top">
+              <span class="pc-badge">Surveillance</span>
+              <span class="pc-arrow">↗</span>
+            </div>
+            <h3>AI-Powered IP Surveillance</h3>
+            <p>Deployed NVR/DVR + IP camera systems with AI analytics — human/motion detection, people counting, vehicle tracking and fast object-based playback search.</p>
+            <div class="pc-tags"><span>NVR/DVR</span><span>HikCentral</span><span>AI Analytics</span></div>
+          </article>
+
+          <article class="project-card glass reveal">
+            <div class="pc-top">
+              <span class="pc-badge">Security</span>
+              <span class="pc-arrow">↗</span>
+            </div>
+            <h3>Site-to-Site VPN &amp; GRE Tunnels</h3>
+            <p>Built encrypted IPsec/GRE tunnels between branch offices, enabling secure inter-site communication and centralized services over untrusted links.</p>
+            <div class="pc-tags"><span>IPsec</span><span>GRE</span><span>MikroTik</span></div>
+          </article>
+
+          <article class="project-card glass reveal">
+            <div class="pc-top">
+              <span class="pc-badge">Telephony</span>
+              <span class="pc-arrow">↗</span>
+            </div>
+            <h3>Enterprise VoIP on Asterisk / FreePBX</h3>
+            <p>Rolled out an office telephony system with extensions, call routing, voicemail and troubleshooting — replacing fragmented communication.</p>
+            <div class="pc-tags"><span>Asterisk</span><span>FreePBX</span><span>VoIP</span></div>
+          </article>
+
+          <article class="project-card glass reveal automation">
+            <div class="pc-top">
+              <span class="pc-badge auto">⚡ Automation</span>
+              <span class="pc-arrow">↗</span>
+            </div>
+            <h3>Network Health &amp; Config Backup Scripts</h3>
+            <p>Python automation for scheduled configuration backups, router restarts and network health checks — with an open router agent for hands-off operations.</p>
+            <div class="pc-tags"><span>Python</span><span>Cron</span><span>RouterOS API</span></div>
+          </article>
+
+          <article class="project-card glass reveal automation">
+            <div class="pc-top">
+              <span class="pc-badge auto">⚡ Automation</span>
+              <span class="pc-arrow">↗</span>
+            </div>
+            <h3>NVR HDD &amp; Playback Alert System</h3>
+            <p>Automated Gmail alerts for HDD health degradation and playback interruptions across surveillance recorders, preventing silent data loss.</p>
+            <div class="pc-tags"><span>Python</span><span>SMTP</span><span>NVR</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CREDENTIALS ================= -->
+    <section class="section" id="credentials">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">05 — Credentials</span>
+          <h2 class="section-title">Certifications &amp; education</h2>
+        </div>
+
+        <div class="cred-grid">
+          <div class="cred-col reveal">
+            <h3 class="cred-h">Certifications &amp; Training</h3>
+            <div class="cert-card glass">
+              <div class="cert-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg></div>
+              <div><b>MikroTik RouterOS</b><p>Certified — Practical Experience</p></div>
+              <span class="cert-state done">Certified</span>
+            </div>
+            <div class="cert-card glass">
+              <div class="cert-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg></div>
+              <div><b>Cisco CCNA</b><p>Knowledge &amp; hands-on lab practice</p></div>
+              <span class="cert-state progress">In Progress</span>
+            </div>
+            <div class="cert-card glass">
+              <div class="cert-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+              <div><b>Introduction to Cybersecurity</b><p>Foundational security training</p></div>
+              <span class="cert-state done">Completed</span>
+            </div>
+          </div>
+
+          <div class="cred-col reveal">
+            <h3 class="cred-h">Education</h3>
+            <div class="edu-card glass">
+              <span class="edu-year">2023</span>
+              <div>
+                <b>Diploma in Engineering — Computer</b>
+                <p>Center For Technology Transfer (CTT), BTEB</p>
+                <span class="edu-gpa">GPA 3.76 / 4.00</span>
+              </div>
+            </div>
+            <div class="edu-card glass">
+              <span class="edu-year">2019</span>
+              <div>
+                <b>Secondary School Certificate (SSC) — Business</b>
+                <p>Tumilia Boys' High School, Dhaka Board</p>
+                <span class="edu-gpa">GPA 3.61 / 5.00</span>
+              </div>
+            </div>
+
+            <div class="lang-card glass">
+              <h4>Languages</h4>
+              <div class="lang-row"><span>Bengali</span><em>Native</em></div>
+              <div class="lang-bar"><i style="width:100%"></i></div>
+              <div class="lang-row"><span>English</span><em>Intermediate</em></div>
+              <div class="lang-bar"><i style="width:65%"></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CAPABILITIES / VISUAL LAB ================= -->
+    <section class="section alt" id="capabilities">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">06 — Capabilities</span>
+          <h2 class="section-title">My skills, in motion</h2>
+          <p class="section-sub">Animated blueprints of the systems I design — infrastructure, security, automation and AI surveillance.</p>
+        </div>
+
+        <div class="visual-grid">
+          <!-- 01 · Infrastructure -->
+          <article class="visual-card glass reveal">
+            <div class="vc-head">
+              <span class="vc-index">01</span>
+              <div>
+                <span class="vc-tag">Infrastructure</span>
+                <h3>Multi-Location Network</h3>
+              </div>
+            </div>
+            <div class="vc-visual">
+              <svg class="diagram" viewBox="0 0 440 270" role="img" aria-label="Multi-location network topology: core MikroTik router connected to four branches, WAN and a managed switch">
+                <path class="link" d="M220 102 L220 36" />
+                <path class="link" d="M220 168 L220 234" />
+                <path class="link" d="M194 118 C150 100 110 70 92 66" />
+                <path class="link" d="M246 118 C290 100 330 70 348 66" />
+                <path class="link" d="M194 152 C150 170 110 200 92 204" />
+                <path class="link" d="M246 152 C290 170 330 200 348 204" />
+
+                <circle class="packet" r="3"><animateMotion dur="2.8s" repeatCount="indefinite" path="M194 118 C150 100 110 70 92 66" /></circle>
+                <circle class="packet" r="3"><animateMotion dur="3.4s" repeatCount="indefinite" path="M246 118 C290 100 330 70 348 66" /></circle>
+                <circle class="packet" r="3"><animateMotion dur="3.1s" repeatCount="indefinite" path="M194 152 C150 170 110 200 92 204" /></circle>
+                <circle class="packet" r="3"><animateMotion dur="2.6s" repeatCount="indefinite" path="M246 152 C290 170 330 200 348 204" /></circle>
+                <circle class="packet" r="2.5"><animateMotion dur="4s" repeatCount="indefinite" path="M220 102 L220 36" /></circle>
+                <circle class="packet" r="2.5"><animateMotion dur="4s" repeatCount="indefinite" path="M220 168 L220 234" /></circle>
+
+                <g class="node wan"><rect x="185" y="8" width="70" height="28" rx="14" /><text x="220" y="22" class="lbl">WAN</text></g>
+                <g class="node sw"><rect x="183" y="234" width="74" height="28" rx="8" /><text x="220" y="248" class="lbl">SWITCH</text></g>
+                <g class="node core"><circle cx="220" cy="135" r="33" /><text x="220" y="131" class="lbl">CORE</text><text x="220" y="145" class="sub">MikroTik</text></g>
+                <g class="node"><rect x="28" y="32" width="64" height="34" rx="9" /><text x="60" y="49" class="lbl">BR-1</text></g>
+                <g class="node"><rect x="348" y="32" width="64" height="34" rx="9" /><text x="380" y="49" class="lbl">BR-2</text></g>
+                <g class="node"><rect x="28" y="204" width="64" height="34" rx="9" /><text x="60" y="221" class="lbl">BR-3</text></g>
+                <g class="node"><rect x="348" y="204" width="64" height="34" rx="9" /><text x="380" y="221" class="lbl">BR-4</text></g>
+              </svg>
+            </div>
+            <p>LAN/WAN connectivity across branch offices using MikroTik routers, VLAN segmentation and managed switches — designed for uptime.</p>
+            <div class="vc-tags"><span>MikroTik</span><span>VLAN</span><span>WAN</span><span>Switching</span></div>
+          </article>
+
+          <!-- 02 · Security -->
+          <article class="visual-card glass reveal">
+            <div class="vc-head">
+              <span class="vc-index">02</span>
+              <div>
+                <span class="vc-tag">Security</span>
+                <h3>Site-to-Site VPN</h3>
+              </div>
+            </div>
+            <div class="vc-visual">
+              <svg class="diagram" viewBox="0 0 440 190" role="img" aria-label="Encrypted site-to-site VPN tunnel between two office sites using GRE and IPsec">
+                <path class="link solid" d="M114 95 L130 95" />
+                <path class="link solid" d="M310 95 L326 95" />
+                <rect class="tunnel" x="126" y="66" width="188" height="58" rx="29" />
+                <rect class="packet" width="9" height="4" rx="1.5"><animateMotion dur="2.6s" repeatCount="indefinite" path="M132 80 L308 80" /></rect>
+                <rect class="packet" width="9" height="4" rx="1.5"><animateMotion dur="2.6s" repeatCount="indefinite" path="M308 110 L132 110" /></rect>
+                <g class="lock" transform="translate(220 88)">
+                  <path class="lock-shackle" d="M-6 0 v-5 a6 6 0 0 1 12 0 v5" />
+                  <rect x="-10" y="0" width="20" height="15" rx="3" />
+                  <circle cx="0" cy="7" r="1.6" class="lock-hole" />
+                </g>
+
+                <g class="node"><rect x="18" y="60" width="96" height="70" rx="12" /><text x="66" y="88" class="lbl">SITE A</text><text x="66" y="103" class="sub">Head Office</text></g>
+                <g class="node"><rect x="326" y="60" width="96" height="70" rx="12" /><text x="374" y="88" class="lbl">SITE B</text><text x="374" y="103" class="sub">Branch</text></g>
+                <text x="220" y="150" class="lbl">GRE + IPsec</text>
+                <text x="220" y="166" class="sub">Encrypted tunnel</text>
+              </svg>
+            </div>
+            <p>Configured GRE and IPsec VPN tunnels to securely connect branch offices with encrypted communication over untrusted links.</p>
+            <div class="vc-tags"><span>GRE</span><span>IPsec</span><span>Encryption</span><span>MikroTik</span></div>
+          </article>
+
+          <!-- 03 · Automation -->
+          <article class="visual-card glass reveal">
+            <div class="vc-head">
+              <span class="vc-index">03</span>
+              <div>
+                <span class="vc-tag">Automation</span>
+                <h3>Python Network Automation</h3>
+              </div>
+            </div>
+            <div class="vc-visual">
+              <div class="term-demo">
+                <div class="term-demo-bar"><span></span><span></span><span></span><em id="autoTermFile">router_backup.py</em></div>
+                <div class="term-demo-body" id="autoTerm" aria-live="polite"></div>
+              </div>
+            </div>
+            <div class="metric-chips">
+              <span><i>⟳</i> Backup</span>
+              <span><i>◷</i> Scheduling</span>
+              <span><i>♥</i> Monitoring</span>
+            </div>
+            <p>Automation scripts for router config backup, scheduled restarts and network health monitoring — hands-off operations.</p>
+          </article>
+
+          <!-- 04 · Surveillance -->
+          <article class="visual-card glass reveal">
+            <div class="vc-head">
+              <span class="vc-index">04</span>
+              <div>
+                <span class="vc-tag">Surveillance</span>
+                <h3>AI Surveillance System</h3>
+              </div>
+            </div>
+            <div class="vc-visual">
+              <div class="cam-feed">
+                <div class="cam-scene"></div>
+                <div class="cam-grid"></div>
+                <div class="cam-scan"></div>
+                <span class="cam-rec"><i></i> REC</span>
+                <span class="cam-time">CAM 01 · 1920×1080</span>
+                <div class="bbox bbox-human"><span>HUMAN · 98%</span></div>
+                <div class="bbox bbox-vehicle"><span>VEHICLE · 91%</span></div>
+                <div class="cam-count"><b>12</b><span>people</span></div>
+              </div>
+            </div>
+            <div class="metric-chips">
+              <span><i>◎</i> Human</span>
+              <span><i>▭</i> Vehicle</span>
+              <span><i>∑</i> Counting</span>
+            </div>
+            <p>AI-based CCTV analytics — human &amp; vehicle detection, people counting and fast object-based playback search.</p>
+          </article>
+        </div>
+
+        <p class="visual-note reveal">These are animated blueprints inspired by real deployments — not live device connections.</p>
+      </div>
+    </section>
+
+    <!-- ================= OPERATIONS HUB ================= -->
+    <section class="section" id="operations">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">07 — Operations</span>
+          <h2 class="section-title">The control room behind the infrastructure</h2>
+          <p class="section-sub">Two live demos in one place — the automation I build and the eight daily IT workflows I run. Switch tabs, toggle a module, or run a full sweep.</p>
+        </div>
+
+        <div class="hub-bar reveal">
+          <div class="hub-tabs" role="tablist" aria-label="Operations demos">
+            <button type="button" class="hub-tab is-active" id="tab-automation" data-hub-tab="automation" role="tab" aria-selected="true" aria-controls="automation">
+              <span class="hub-tab-ico">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2.5-7 5 14 2.5-7h4"/></svg>
+              </span>
+              <span class="hub-tab-copy"><b>Automation Lab</b><em>Live monitor &amp; self-healing scripts</em></span>
+            </button>
+            <button type="button" class="hub-tab" id="tab-ops" data-hub-tab="ops" role="tab" aria-selected="false" aria-controls="ops" tabindex="-1">
+              <span class="hub-tab-ico">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
+              </span>
+              <span class="hub-tab-copy"><b>IT Ops Center</b><em>8 toggleable daily workflows</em></span>
+            </button>
+          </div>
+          <span class="hub-live glass"><span class="pulse-dot"></span> both demos live</span>
+        </div>
+
+        <div class="hub-panel is-active" id="automation" data-hub-panel="automation" role="tabpanel" aria-labelledby="tab-automation">
+          <div class="auto-layout">
+            <div class="auto-info reveal">
+              <p class="auto-lead">
+                I don't just fix networks — I <strong>automate</strong> their upkeep. From scheduled
+                config backups to health checks and instant alerts, these scripts remove repetitive
+                manual work and catch problems before users notice.
+              </p>
+              <ul class="auto-list">
+                <li>
+                  <span class="auto-ico">⟳</span>
+                  <div><b>Scheduled Config Backups</b><p>Automatic RouterOS/Cisco config snapshots with versioned history.</p></div>
+                </li>
+                <li>
+                  <span class="auto-ico">⏻</span>
+                  <div><b>Scheduled Restarts</b><p>Timed router/device restarts for uptime hygiene and maintenance windows.</p></div>
+                </li>
+                <li>
+                  <span class="auto-ico">♥</span>
+                  <div><b>Network Health Checks</b><p>Python scripts that probe latency, interfaces and services, then report status.</p></div>
+                </li>
+                <li>
+                  <span class="auto-ico">✉</span>
+                  <div><b>Automated Email Alerts</b><p>Gmail notifications for NVR HDD health and playback-stopped events.</p></div>
+                </li>
+              </ul>
+              <div class="auto-note glass">
+                <span class="pulse-dot"></span>
+                <p>The dashboard on the right updates automatically — no refresh needed.</p>
+              </div>
+            </div>
+
+            <!-- LIVE MONITOR -->
+            <div class="monitor glass reveal" aria-label="Live network monitor demo">
+              <div class="mon-head">
+                <div class="mon-title">
+                  <span class="mon-dot"></span>
+                  <b>Live Network Monitor</b>
+                </div>
+                <span class="mon-live"><span class="pulse-dot"></span> LIVE</span>
+              </div>
+
+              <div class="mon-stats">
+                <div class="mon-stat">
+                  <span>Uptime</span>
+                  <b id="mUptime">99.98%</b>
+                </div>
+                <div class="mon-stat">
+                  <span>Latency</span>
+                  <b id="mLatency">12 ms</b>
+                </div>
+                <div class="mon-stat">
+                  <span>Devices</span>
+                  <b id="mDevices">42/45</b>
+                </div>
+                <div class="mon-stat">
+                  <span>Throughput</span>
+                  <b id="mThroughput">186 Mbps</b>
+                </div>
+              </div>
+
+              <div class="mon-chart">
+                <canvas id="sparkline" height="70" aria-hidden="true"></canvas>
+                <span class="chart-label">Throughput · last 60s</span>
+              </div>
+
+              <div class="mon-sites">
+                <div class="site"><span>Head Office</span><em class="ok">Online</em></div>
+                <div class="site"><span>Branch — Uttara</span><em class="ok">Online</em></div>
+                <div class="site"><span>Branch — Gazipur</span><em class="ok">Online</em></div>
+                <div class="site"><span>Camera Cluster A</span><em class="warn">High load</em></div>
+                <div class="site"><span>Camera Cluster B</span><em class="ok">Online</em></div>
+              </div>
+
+              <div class="mon-log" id="monLog" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- IT OPS CENTER PANEL -->
+        <div class="hub-panel" id="ops" data-hub-panel="ops" role="tabpanel" aria-labelledby="tab-ops" hidden>
+          <div class="hub-intro reveal">
+            <p><b>IT Ops Center</b> — the responsibilities I own at Fu Infotech, mapped into eight automation-ready workflows. Toggle one off, run a single check, or sweep them all.</p>
+          </div>
+
+          <div class="ops-top glass reveal">
+            <div class="ops-ring-wrap" aria-hidden="true">
+              <svg viewBox="0 0 120 120" class="ops-ring">
+                <circle class="ops-ring-track" cx="60" cy="60" r="52" />
+                <circle class="ops-ring-bar" id="opsRing" cx="60" cy="60" r="52" />
+              </svg>
+              <div class="ops-ring-label">
+                <b id="opsCoverage">100%</b>
+                <span>automated</span>
+              </div>
+            </div>
+
+            <div class="ops-summary">
+              <h3>Daily operations, on autopilot</h3>
+              <p>Eight recurring IT workflows — surveillance, network, servers, workforce, inventory, security, reporting and support — monitored and executed automatically.</p>
+              <div class="ops-stats">
+                <div><b id="opsTasks">27</b><span>tasks automated today</span></div>
+                <div><b id="opsHours">6.5h</b><span>manual hours saved</span></div>
+                <div><b id="opsAlerts">5</b><span>issues caught early</span></div>
+              </div>
+            </div>
+
+            <button class="btn btn-primary ops-run" id="opsRun" type="button">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3l14 9-14 9V3z"/></svg>
+              Run all checks
+            </button>
+          </div>
+
+          <div class="ops-grid">
+            <!-- 1 · CCTV -->
+            <article class="ops-module glass reveal" data-ops="cctv">
+              <div class="ops-mod-head">
+                <span class="ops-ico"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></span>
+                <div class="ops-mod-title"><h3>CCTV &amp; NVR Health</h3><span>Surveillance</span></div>
+                <label class="switch"><input type="checkbox" checked aria-label="Enable CCTV and NVR automation" /><span class="track"><span class="thumb"></span></span></label>
+              </div>
+              <p>Detects offline cameras, verifies recording, storage and playback across every NVR.</p>
+              <div class="ops-metrics">
+                <span><b data-metric="cctv-cams">24/24</b> cameras online</span>
+                <span><b data-metric="cctv-hdd">98%</b> HDD health</span>
+              </div>
+              <div class="ops-mod-foot">
+                <span class="ops-status ok" data-status>Auto-checked 2m ago</span>
+                <button class="ops-mini" data-run type="button">Run</button>
+              </div>
+            </article>
+
+            <!-- 2 · Network -->
+            <article class="ops-module glass reveal" data-ops="network">
+              <div class="ops-mod-head">
+                <span class="ops-ico"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg></span>
+                <div class="ops-mod-title"><h3>Network &amp; Link Monitor</h3><span>MikroTik / Switch</span></div>
+                <label class="switch"><input type="checkbox" checked aria-label="Enable network monitoring automation" /><span class="track"><span class="thumb"></span></span></label>
+              </div>
+              <p>Watches link status, latency, bandwidth and failover across office and branch networks.</p>
+              <div class="ops-metrics">
+                <span><b data-metric="net-devices">42/45</b> devices up</span>
+                <span><b data-metric="net-latency">12 ms</b> avg latency</span>
+              </div>
+              <div class="ops-mod-foot">
+                <span class="ops-status ok" data-status>Links stable · 1m ago</span>
+                <button class="ops-mini" data-run type="button">Run</button>
+              </div>
+            </article>
+
+            <!-- 3 · Server / ERP -->
+            <article class="ops-module glass reveal" data-ops="server">
+              <div class="ops-mod-head">
+                <span class="ops-ico"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 6h.01M6 18h.01"/></svg></span>
+                <div class="ops-mod-title"><h3>Server, Backup &amp; ERP</h3><span>Systems</span></div>
+                <label class="switch"><input type="checkbox" checked aria-label="Enable server and ERP automation" /><span class="track"><span class="thumb"></span></span></label>
+              </div>
+              <p>Server health, scheduled backup, disk space and ERP availability checks with alerts.</p>
+              <div class="ops-metrics">
+                <span><b data-metric="srv-servers">6/6</b> servers healthy</span>
+                <span><b data-metric="srv-backup">02:00</b> last backup</span>
+              </div>
+              <div class="ops-mod-foot">
+                <span class="ops-status ok" data-status>Backup verified · 3m ago</span>
+                <button class="ops-mini" data-run type="button">Run</button>
+              </div>
+            </article>
+
+            <!-- 4 · Attendance -->
+            <article class="ops-module glass reveal" data-ops="attendance">
+              <div class="ops-mod-head">
+                <span class="ops-ico"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/><path d="M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="m16 16 2 2 4-4"/></svg></span>
+                <div class="ops-mod-title"><h3>Attendance &amp; Biometric</h3><span>Workforce</span></div>
+                <label class="switch"><input type="checkbox" checked aria-label="Enable attendance automation" /><span class="track"><span class="thumb"></span></span></label>
+              </div>
+              <p>Syncs biometric devices, repairs connectivity and prepares monthly attendance data.</p>
+              <div class="ops-metrics">
+                <span><b data-metric="att-devices">3/3</b> devices synced</span>
+                <span><b data-metric="att-sync">08:10</b> last sync</span>
+              </div>
+              <div class="ops-mod-foot">
+                <span class="ops-status ok" data-status>Synced 4m ago</span>
+                <button class="ops-mini" data-run type="button">Run</button>
+              </div>
+            </article>
+
+            <!-- 5 · Stock -->
+            <article class="ops-module glass reveal" data-ops="stock">
+              <div class="ops-mod-head">
+                <span class="ops-ico"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21 8-9-5-9 5v8l9 5 9-5V8z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></span>
+                <div class="ops-mod-title"><h3>Stock &amp; Asset Ledger</h3><span>Inventory</span></div>
+                <label class="switch"><input type="checkbox" checked aria-label="Enable stock and asset automation" /><span class="track"><span class="thumb"></span></span></label>
+              </div>
+              <p>Tracks IT equipment, issue/receive records and raises low-stock reorder alerts.</p>
+              <div class="ops-metrics">
+                <span><b data-metric="stk-assets">214</b> assets tracked</span>
+                <span><b data-metric="stk-low">3</b> low-stock alerts</span>
+              </div>
+              <div class="ops-mod-foot">
+                <span class="ops-status warn" data-status>3 reorders pending</span>
+                <button class="ops-mini" data-run type="button">Run</button>
+              </div>
+            </article>
+
+            <!-- 6 · Access -->
+            <article class="ops-module glass reveal" data-ops="access">
+              <div class="ops-mod-head">
+                <span class="ops-ico"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/><circle cx="12" cy="16" r="1"/></svg></span>
+                <div class="ops-mod-title"><h3>Password &amp; Access Audit</h3><span>Security</span></div>
+                <label class="switch"><input type="checkbox" checked aria-label="Enable access audit automation" /><span class="track"><span class="thumb"></span></span></label>
+              </div>
+              <p>Audits device credentials, admin access and password expiry across the IT estate.</p>
+              <div class="ops-metrics">
+                <span><b data-metric="acc-accounts">128</b> accounts checked</span>
+                <span><b data-metric="acc-expire">2</b> expiring soon</span>
+              </div>
+              <div class="ops-mod-foot">
+                <span class="ops-status warn" data-status>2 passwords expiring</span>
+                <button class="ops-mini" data-run type="button">Run</button>
+              </div>
+            </article>
+
+            <!-- 7 · Reporting -->
+            <article class="ops-module glass reveal" data-ops="report">
+              <div class="ops-mod-head">
+                <span class="ops-ico"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M8 11h8M8 15h6"/></svg></span>
+                <div class="ops-mod-title"><h3>Workflow Reporting</h3><span>Reporting</span></div>
+                <label class="switch"><input type="checkbox" checked aria-label="Enable workflow report automation" /><span class="track"><span class="thumb"></span></span></label>
+              </div>
+              <p>Collects employee workflow data and compiles the monthly IT operations report.</p>
+              <div class="ops-metrics">
+                <span><b data-metric="rep-reports">Dec</b> report ready</span>
+                <span><b data-metric="rep-tasks">96%</b> tasks closed</span>
+              </div>
+              <div class="ops-mod-foot">
+                <span class="ops-status ok" data-status>Report generated · 6m ago</span>
+                <button class="ops-mini" data-run type="button">Run</button>
+              </div>
+            </article>
+
+            <!-- 8 · Support -->
+            <article class="ops-module glass reveal" data-ops="support">
+              <div class="ops-mod-head">
+                <span class="ops-ico"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/></svg></span>
+                <div class="ops-mod-title"><h3>Remote Branch Support</h3><span>Support</span></div>
+                <label class="switch"><input type="checkbox" checked aria-label="Enable remote support automation" /><span class="track"><span class="thumb"></span></span></label>
+              </div>
+              <p>Diagnoses branch connectivity remotely and opens prioritized support tickets.</p>
+              <div class="ops-metrics">
+                <span><b data-metric="sup-branches">4/4</b> branches reachable</span>
+                <span><b data-metric="sup-tickets">1</b> open ticket</span>
+              </div>
+              <div class="ops-mod-foot">
+                <span class="ops-status ok" data-status>All branches reachable</span>
+                <button class="ops-mini" data-run type="button">Run</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="ops-log glass reveal">
+            <div class="ops-log-head">
+              <span class="pulse-dot"></span>
+              <b>Live automation log</b>
+              <span class="ops-log-live">auto-updating</span>
+            </div>
+            <div class="ops-log-body" id="opsLog" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section alt" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">08 — Contact</span>
+          <h2 class="section-title">Let's build something resilient</h2>
+          <p class="section-sub">Open to Network Engineering, IT Infrastructure &amp; Security roles, and freelance projects.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <a class="contact-card glass" href="mailto:junaidhossain591@gmail.com">
+              <span class="ci-ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
+              <div><span>Email</span><b>junaidhossain591@gmail.com</b></div>
+            </a>
+            <a class="contact-card glass" href="tel:+8801720470056">
+              <span class="ci-ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+              <div><span>Phone</span><b>+880 1720-470056</b></div>
+            </a>
+            <div class="contact-card glass">
+              <span class="ci-ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+              <div><span>Location</span><b>Tumilia, Kaligonj, Gazipur, Dhaka</b></div>
+            </div>
+            <div class="contact-socials">
+              <a href="https://linkedin.com/in/junaid-bhuiyan-network-engineer" target="_blank" rel="noopener">LinkedIn ↗</a>
+              <a href="https://github.com/Junaidbhuiyan591" target="_blank" rel="noopener">GitHub ↗</a>
+              <a href="https://junaidbhuiyan.netlify.app" target="_blank" rel="noopener">Portfolio ↗</a>
+            </div>
+          </div>
+
+          <form class="contact-form glass reveal" id="contactForm" novalidate>
+            <div class="field-row">
+              <div class="field">
+                <label for="cf-name">Name</label>
+                <input type="text" id="cf-name" name="name" placeholder="Your name" required />
+              </div>
+              <div class="field">
+                <label for="cf-email">Email</label>
+                <input type="email" id="cf-email" name="email" placeholder="you@company.com" required />
+              </div>
+            </div>
+            <div class="field">
+              <label for="cf-subject">Subject</label>
+              <input type="text" id="cf-subject" name="subject" placeholder="Job opportunity / Project inquiry" required />
+            </div>
+            <div class="field">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" name="message" rows="5" placeholder="Tell me about the role or project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4 20-7z"/><path d="M22 2 11 13"/></svg>
+              Send Message
+            </button>
+            <p class="form-note" id="formNote">This opens your email app with the message pre-filled — instant, no server needed.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="footer-logo" aria-label="Junaid Bhuiyan home">
+        <span class="brand-mark">JB</span>
+        <span class="footer-name">Junaid Bhuiyan</span>
+      </a>
+      <p class="footer-tagline">Network &amp; IT Executive</p>
+
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="socials footer-socials" aria-label="Social links">
+          <a href="https://linkedin.com/in/junaid-bhuiyan-network-engineer" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+          </a>
+          <a href="https://github.com/Junaidbhuiyan591" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.3-1.7-1.3-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.73 1.27 3.4.97.1-.75.41-1.27.74-1.56-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.43-2.7 5.4-5.28 5.69.42.36.79 1.08.79 2.18v3.23c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg>
+          </a>
+          <a href="mailto:junaidhossain591@gmail.com" aria-label="Email" title="Email">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          </a>
+          <a href="tel:+8801720470056" aria-label="Phone" title="Phone">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          </a>
+        </div>
+
+      <p class="footer-copy">© <span id="year"></span> Junaid Bhuiyan. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- back to top -->
+  <button class="to-top" id="toTop" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <!-- ================= AI ASSISTANT ================= -->
+  <button class="assistant-fab" id="assistantFab" aria-label="Open AI assistant" title="Ask my AI assistant">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="2"/><path d="M12 7v4M8 16h.01M16 16h.01"/></svg>
+    <span class="fab-badge">AI</span>
+  </button>
+
+  <div class="assistant" id="assistant" aria-hidden="true">
+    <div class="assistant-head">
+      <div class="ah-left">
+        <span class="ah-avatar">AI</span>
+        <div><b>Junaid's Assistant</b><span class="ah-status"><span class="pulse-dot"></span> Online</span></div>
+      </div>
+      <button class="icon-btn" id="assistantClose" aria-label="Close assistant">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="assistant-body" id="assistantBody">
+      <div class="msg bot">
+        <p>Hi! 👋 I'm Junaid's AI assistant. Ask me about his <b>skills</b>, <b>experience</b>, <b>projects</b>, <b>automation</b> work, or how to <b>contact</b> him.</p>
+      </div>
+    </div>
+    <div class="assistant-chips" id="assistantChips">
+      <button data-q="What are his skills?">Skills</button>
+      <button data-q="Tell me about his experience">Experience</button>
+      <button data-q="What automation does he do?">Automation</button>
+      <button data-q="How can I contact him?">Contact</button>
+    </div>
+    <form class="assistant-input" id="assistantForm">
+      <input type="text" id="assistantText" placeholder="Ask something..." autocomplete="off" aria-label="Message" />
+      <button type="submit" class="icon-btn send" aria-label="Send">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4 20-7z"/><path d="M22 2 11 13"/></svg>
+      </button>
+    </form>
+  </div>
+
+  <!-- ================= COMMAND PALETTE ================= -->
+  <div class="palette" id="palette" aria-hidden="true">
+    <div class="palette-panel">
+      <div class="palette-search">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" id="paletteInput" placeholder="Type a command or section..." aria-label="Command search" />
+        <kbd>ESC</kbd>
+      </div>
+      <ul class="palette-list" id="paletteList"></ul>
+      <div class="palette-foot"><span><kbd>↑</kbd><kbd>↓</kbd> navigate</span><span><kbd>↵</kbd> select</span><span>Ctrl / ⌘ + K</span></div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
